@@ -1,91 +1,128 @@
 # 🤖 AI Data Analyst Agent
 
 <p align="center">
-  <b>Upload. Clean. Analyze. Visualize. Ask. Verify. Report.</b>
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Groq-AI-F55036?style=for-the-badge" alt="Groq AI" />
+</p>
+
+<h3 align="center">Upload → Clean → Analyze → Visualize → Ask → Verify → Report</h3>
+
+<p align="center">
+  An end-to-end AI-powered data analysis platform that transforms raw CSV/Excel datasets into interactive analytics, business insights, verified answers, and executive-ready reports.
 </p>
 
 <p align="center">
-  An AI-powered data analysis dashboard that turns raw CSV/Excel files into actionable insights, interactive analytics, verified results, and executive-ready reports.
+  <a href="https://ai-data-analyst-agent-cchcy2megkox2hjvcxnfyr.streamlit.app/">🚀 LIVE DEMO</a> •
+  <a href="https://github.com/Priyanshu710-ui/ai-data-analyst-agent">⭐ GitHub Repository</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/Priyanshu710-ui/ai-data-analyst-agent">⭐ GitHub</a> •
-  <a href="https://ai-data-analyst-agent.streamlit.app/">🚀 Live Demo</a>
-</p>
-
-> **⚡ Built with Streamlit + Pandas + Groq AI**
 
 ---
 
-## 🚀 What Is This?
+## 🚀 Live Demo
 
-**AI Data Analyst Agent** is an end-to-end analytics application designed to automate the boring parts of exploratory data analysis.
+### 👉 [OPEN AI DATA ANALYST AGENT](https://ai-data-analyst-agent-cchcy2megkox2hjvcxnfyr.streamlit.app/)
 
-Give it a CSV, TSV, or Excel dataset and the application can:
+Upload your own **CSV / TSV / Excel** file or use the built-in sample dataset to see the complete pipeline in action.
+
+> **Note:** Streamlit Cloud may put inactive apps to sleep. If the app is sleeping, use the wake-up button and give it a moment to start.
+
+---
+
+## 🧠 What Is This?
+
+**AI Data Analyst Agent** is a complete analytics application that automates the repetitive workflow of exploratory data analysis.
+
+Instead of manually cleaning a dataset, calculating statistics, creating charts, and writing findings, the agent coordinates the entire workflow:
 
 ```text
-📂 Dataset
-   ↓
-🧹 Clean Data
-   ↓
-🔍 Profile Dataset
-   ↓
-📊 Calculate Metrics
-   ↓
-📈 Generate Charts
-   ↓
-🧠 Groq AI Insights
-   ↓
-💬 Ask Your Dataset
-   ↓
-🛡️ Verify Results with Pandas
-   ↓
-📋 Executive Dashboard
-   ↓
-📄 Full Report
+                 📂 DATASET
+                     │
+                     ▼
+               🧹 CLEAN DATA
+                     │
+                     ▼
+              🔍 PROFILE DATA
+                     │
+                     ▼
+              📊 CALCULATE
+                 METRICS
+                     │
+                     ▼
+               📈 CHARTS
+                     │
+                     ▼
+              🧠 GROQ AI
+                INSIGHTS
+                     │
+                     ▼
+             💬 DATASET Q&A
+                     │
+                     ▼
+             🛡️ VERIFY WITH
+                  PANDAS
+                     │
+                     ▼
+             📋 DASHBOARD
+                     │
+                     ▼
+              📄 REPORT
 ```
 
-The important part: **AI explains the results, while numerical answers can be verified directly from the cleaned dataset.**
+### The core idea
+
+> **AI explains the data. Pandas calculates and verifies the numbers.**
+
+That separation makes the application more trustworthy for analytical questions.
 
 ---
 
-## ✨ Highlights
+## ✨ Features
 
 ### 🧹 Automated Data Cleaning
-- Detects duplicate rows
-- Handles missing values
-- Flags numerical outliers
-- Produces a cleaning report
+- Duplicate detection and removal
+- Missing-value handling
+- Numerical outlier detection
+- Cleaning summary and quality report
 
-### 🔍 Dataset Profiling
-Automatically reports:
-- Row and column counts
-- Data types
-- Unique values
+### 🔍 Automatic Dataset Profiling
+- Dataset dimensions
+- Column data types
+- Unique-value counts
 - Missing-value percentages
 - Numeric statistics
 - Categorical summaries
 
-### 📊 Analytics & Visualization
-Automatically calculates statistics and creates charts for useful patterns such as:
+### 📊 Statistical Analysis
+- Descriptive statistics
+- Correlation analysis
+- Revenue and profit analysis
+- Group-level comparisons
+- Dataset-specific metrics
+
+### 📈 Automatic Visualization
+Generate charts automatically for important relationships and distributions, including:
+
 - Revenue by region
 - Revenue by product category
 - Profit by customer segment
 - Numeric distributions
 - Correlations
-- Other dataset-specific visualizations
+- Other useful dataset-level visualizations
 
-### 🧠 Groq-Powered AI Insights
-Uses a Groq-hosted LLM to generate:
-- Dataset overview
-- Data-quality explanation
-- Key findings
-- Business recommendations
+### 🧠 Groq AI Insights
+The LLM analyzes the computed dataset summary and produces:
 
-The model can be configured through `.env` using `LLM_MODEL`.
+- **Overview**
+- **Data Quality**
+- **Key Findings**
+- **Recommendations**
+
+The model is configurable through `LLM_MODEL`.
 
 ### 💬 Ask Your Dataset
-Ask questions in plain English, for example:
+Ask questions naturally:
 
 > **Which region generated the most revenue?**
 
@@ -95,59 +132,74 @@ Ask questions in plain English, for example:
 
 > **What factors are related to profit?**
 
-### 🛡️ Verified Analysis
-For supported numerical questions, the application calculates the result directly with **Pandas** instead of blindly trusting an LLM response.
+No SQL required for supported questions.
 
-This creates a useful separation:
+### 🛡️ Verified Analysis
+For supported numerical questions, the result is calculated directly from the cleaned dataset using Pandas.
 
 ```text
-LLM → explains
-Pandas → calculates / verifies
+             USER QUESTION
+                    ↓
+            QUESTION LOGIC
+                    ↓
+             PANDAS QUERY
+                    ↓
+          VERIFIED NUMERICAL RESULT
+                    ↓
+              AI EXPLANATION
 ```
 
-### 📋 Executive Dashboard
-After analysis, the app provides a business-friendly dashboard with:
-- Total revenue
-- Total profit
-- Total orders
-- Average customer rating
-- Revenue by region
-- Revenue by category
-- Customer-segment performance
-- Quick business summaries
+This helps prevent an LLM from simply guessing a numerical answer.
 
-### 📄 Automated Reports
-Generate an analysis report containing the dataset profile, data-quality results, metrics, charts, insights, and recommendations.
+### 📋 Executive Dashboard
+A business-focused dashboard surfaces:
+
+- Total Revenue
+- Total Profit
+- Total Orders
+- Average Customer Rating
+- Revenue by Region
+- Revenue by Category
+- Customer Segment Performance
+- Key business findings
+
+### 📄 Automated Reporting
+Generate a complete report containing the dataset profile, cleaning results, metrics, visualizations, AI insights, and recommendations.
 
 ---
 
-## 🖥️ Live Demo
+## 🖥️ Application Flow
 
-### 🚀 [Open AI Data Analyst Agent](https://ai-data-analyst-agent.streamlit.app/)
-
-> If the hosted app is sleeping, give it a moment to wake up.
-
-### Deploy your own copy
-
-[![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=Priyanshu710-ui/ai-data-analyst-agent&branch=main&mainModule=app.py)
+| Stage | What happens |
+|---|---|
+| 📂 Upload | CSV, TSV, XLSX, or XLS dataset |
+| 🧹 Clean | Missing values, duplicates, outliers |
+| 🔍 Profile | Understand columns and distributions |
+| 📊 Analyze | Calculate statistics and correlations |
+| 📈 Visualize | Generate useful charts automatically |
+| 🧠 Explain | Groq generates business insights |
+| 💬 Ask | Query the dataset in plain English |
+| 🛡️ Verify | Pandas validates supported numerical answers |
+| 📋 Dashboard | Present executive-level KPIs |
+| 📄 Report | Generate a complete analysis report |
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
+| Technology | Purpose |
 |---|---|
-| Language | Python 3.10+ |
-| UI | Streamlit |
-| Data Processing | Pandas, NumPy |
-| Statistics | SciPy |
-| Visualization | Plotly, Streamlit charts |
-| AI | Groq API |
-| Model | Configurable via `LLM_MODEL` |
-| File Support | CSV, TSV, XLSX, XLS |
-| API | FastAPI + Uvicorn |
-| Environment | python-dotenv |
-| Reports | Markdown / ReportLab |
+| **Python** | Core application logic |
+| **Pandas** | Data processing and verification |
+| **NumPy** | Numerical operations |
+| **SciPy** | Statistical analysis |
+| **Plotly** | Interactive visualization |
+| **Streamlit** | Web application UI |
+| **Groq API** | LLM-powered insights and Q&A |
+| **FastAPI** | API layer |
+| **Uvicorn** | API server |
+| **python-dotenv** | Environment configuration |
+| **ReportLab** | Report generation |
 
 ---
 
@@ -156,53 +208,53 @@ Generate an analysis report containing the dataset profile, data-quality results
 ```text
 ai-data-analyst-agent/
 │
-├── app.py                         # Main Streamlit application
-├── requirements.txt               # Python dependencies
-├── .env.example                   # Environment variable template
+├── app.py
+├── requirements.txt
+├── .env.example
 ├── .gitignore
 │
 ├── api/
-│   └── main.py                    # FastAPI backend
+│   └── main.py
 │
 ├── src/
-│   ├── agent.py                   # Main analysis orchestrator
-│   ├── data_loader.py             # CSV / Excel loading
-│   ├── data_cleaning.py           # Cleaning + quality checks
-│   ├── profiling.py               # Dataset profiling
-│   ├── metrics.py                 # Statistics + correlations
-│   ├── visualization.py            # Chart generation
-│   ├── insights.py                # Groq AI insight generation
-│   ├── data_chat.py               # Natural-language dataset Q&A
-│   ├── verified_analysis.py       # Pandas-backed result verification
-│   └── report_generator.py         # Report creation
+│   ├── agent.py
+│   ├── data_loader.py
+│   ├── data_cleaning.py
+│   ├── profiling.py
+│   ├── metrics.py
+│   ├── visualization.py
+│   ├── insights.py
+│   ├── data_chat.py
+│   ├── verified_analysis.py
+│   └── report_generator.py
 │
 ├── sample_data/
-│   └── sample_sales.csv            # Ready-to-use demo dataset
+│   └── sample_sales.csv
 │
-└── outputs/                       # Generated analysis outputs
+└── outputs/
 ```
 
 ---
 
-## ⚙️ Run Locally
+## ⚡ Run Locally
 
-### 1. Clone the repository
+### 1. Clone
 
 ```bash
 git clone https://github.com/Priyanshu710-ui/ai-data-analyst-agent.git
 cd ai-data-analyst-agent
 ```
 
-### 2. Create a virtual environment
+### 2. Create virtual environment
 
-**Windows PowerShell:**
+**Windows PowerShell**
 
 ```powershell
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
-**macOS / Linux:**
+**macOS / Linux**
 
 ```bash
 python -m venv venv
@@ -224,127 +276,143 @@ GROQ_API_KEY=your_groq_api_key_here
 LLM_MODEL=openai/gpt-oss-120b
 ```
 
-Never commit your real API key. `.env` is ignored by Git.
+**Never commit your real API key.**
 
-### 5. Start the app
+### 5. Run
 
 ```bash
 streamlit run app.py
 ```
 
-Then open the local Streamlit URL shown in the terminal.
+Open the local URL displayed by Streamlit.
 
 ---
 
-## 🧪 Quick Demo
+## 🧪 Try It in 30 Seconds
 
-You don't need to prepare a dataset first.
-
-1. Start the app.
-2. Click **🧪 Try Sample Dataset**.
-3. Click **🚀 Run Full AI Analysis**.
-4. Explore the dashboard.
-5. Open **AI Insights** for Groq-generated analysis.
-6. Use **Ask Your Dataset** to ask questions in plain English.
-7. Check **Verified Analysis** for Pandas-backed numerical results.
-8. Open the report when you want the complete analysis.
+1. Open the [🚀 Live Demo](https://ai-data-analyst-agent-cchcy2megkox2hjvcxnfyr.streamlit.app/).
+2. Click **Try Sample Dataset**.
+3. Run the full analysis.
+4. Explore **Overview** and **Data Quality**.
+5. Check **Metrics** and **Charts**.
+6. Read **AI Insights**.
+7. Ask a question in **Ask Your Dataset**.
+8. Compare the answer with **Verified Analysis**.
+9. Open **Full Report**.
 
 ---
 
 ## 🔐 Environment Variables
 
-| Variable | Required | Description |
+| Variable | Required | Example |
 |---|---|---|
-| `GROQ_API_KEY` | Yes for AI features | Groq API key |
-| `LLM_MODEL` | No | Groq model name; defaults to `openai/gpt-oss-120b` |
+| `GROQ_API_KEY` | For AI features | `gsk_...` |
+| `LLM_MODEL` | Optional | `openai/gpt-oss-120b` |
 
-The application can still perform the non-LLM data-analysis pipeline without an AI key, but AI-generated insights and dataset Q&A require Groq access.
+For Streamlit Cloud, add these values under **App → Settings → Secrets**.
 
----
-
-## 🧠 Why the Verification Layer Matters
-
-A normal LLM chatbot may produce a plausible-looking numerical answer without actually calculating it from the complete dataset.
-
-This project adds a verification layer for supported questions:
-
-```text
-User Question
-     ↓
-Question Understanding
-     ↓
-Pandas Calculation
-     ↓
-Verified Numerical Result
-     ↓
-AI Explanation
+```toml
+GROQ_API_KEY = "your_groq_api_key_here"
+LLM_MODEL = "openai/gpt-oss-120b"
 ```
 
-That makes the application much more useful for analytical workflows where **correct numbers matter**.
-
 ---
 
-## 📌 Example Output
+## 🎯 Example Questions
 
-For a sales dataset, the application can answer questions such as:
+The dataset assistant can handle questions such as:
 
 ```text
-🏆 Top Revenue Region
-West
-
-Revenue: 225,252.08
+💰 Which region generated the most revenue?
+📦 Which product category is most profitable?
+⭐ What is the average customer rating?
+👥 Which customer segment has the highest average profit?
+📈 What factors are related to profit?
 ```
 
-and provide the underlying region-by-region calculation so the result is transparent and reproducible.
+For supported numerical questions, the app can show a Pandas-calculated result alongside the AI explanation.
 
 ---
 
-## 🎯 Use Cases
+## 💼 Why This Project Stands Out
 
-- Business intelligence demos
-- Sales analytics
+This isn't just a chatbot wrapped around a CSV.
+
+It combines:
+
+```text
+Python
+  +
+Data Engineering
+  +
+Statistical Analysis
+  +
+Visualization
+  +
+LLM Integration
+  +
+Agent Orchestration
+  +
+Natural Language Q&A
+  +
+Numerical Verification
+  +
+Automated Reporting
+  =
+End-to-End AI Data Analyst
+```
+
+### Skills demonstrated
+
+- Python application development
+- Data cleaning and preprocessing
 - Exploratory data analysis
-- Portfolio projects
-- Data-quality auditing
-- Dataset Q&A
-- Automated reporting
-- AI-assisted analytics workflows
+- Statistical reasoning
+- Interactive visualization
+- LLM API integration
+- AI-agent orchestration
+- Natural-language data querying
+- Result verification
+- Streamlit application development
+- FastAPI backend development
+- Automated report generation
 
 ---
 
-## 💼 Portfolio Value
+## 🌟 Project Highlights
 
-This project demonstrates practical experience with:
-
-- Python
-- Pandas
-- Streamlit
-- FastAPI
-- LLM integration
-- Groq API
-- Data cleaning
-- Statistical analysis
-- Data visualization
-- AI-agent orchestration
-- Result verification
-- Automated reporting
-
-It is built as a complete application rather than a single notebook or isolated model demo.
+| Capability | Status |
+|---|:---:|
+| CSV / Excel Upload | ✅ |
+| Automated Cleaning | ✅ |
+| Dataset Profiling | ✅ |
+| Statistical Metrics | ✅ |
+| Correlation Analysis | ✅ |
+| Automatic Charts | ✅ |
+| Groq AI Insights | ✅ |
+| Natural Language Q&A | ✅ |
+| Pandas Verification | ✅ |
+| Executive Dashboard | ✅ |
+| Automated Reports | ✅ |
+| Live Deployment | ✅ |
 
 ---
 
 ## 👨‍💻 Author
 
-**Priyanshu**
+### **Priyanshu**
 
-- GitHub: [@Priyanshu710-ui](https://github.com/Priyanshu710-ui)
-- Repository: [AI Data Analyst Agent](https://github.com/Priyanshu710-ui/ai-data-analyst-agent)
+Building practical AI + data applications with Python.
+
+- 🔗 **GitHub:** [Priyanshu710-ui](https://github.com/Priyanshu710-ui)
+- 🚀 **Live Project:** [AI Data Analyst Agent](https://ai-data-analyst-agent-cchcy2megkox2hjvcxnfyr.streamlit.app/)
+- 📦 **Repository:** [ai-data-analyst-agent](https://github.com/Priyanshu710-ui/ai-data-analyst-agent)
 
 ---
 
-## ⭐ Support
+## ⭐ Show Some Love
 
-If this project helped you or you like the idea, consider giving the repository a ⭐ on GitHub.
+If you found this project useful or interesting, **star the repository ⭐** and feel free to explore the code.
 
 ---
 
